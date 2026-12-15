@@ -9,17 +9,17 @@ A command-line version of the classic *Deal or No Deal* TV game show written in 
 
 ## How to Compile and Run
 
-### Clone the Repository
-```bash
+### 1. Clone the Repository
+```cmd
 git clone https://github.com/NoahHess22/Deal-or-No-Deal.git
 ```
 
-### Navigate to game folder
-```bash
-cd deal-or-no-deal-cpp
+### 2. Navigate to the Game Folder
+```cmd
+cd Deal-or-No-Deal
 ```
 
-### Using Windows Command Prompt (with g++)
+### 3. Compile and Run (Windows Command Prompt with g++)
 ```cmd
 g++ main.cpp -o deal_or_no_deal.exe
 deal_or_no_deal.exe
