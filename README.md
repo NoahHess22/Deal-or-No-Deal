@@ -11,7 +11,7 @@ A command-line version of the classic *Deal or No Deal* TV game show written in 
 
 ### Clone the Repository
 ```bash
-git clone https://github.com
+git clone https://github.com/NoahHess22/Deal-or-No-Deal.git
 ```
 
 ### Navigate to game folder
